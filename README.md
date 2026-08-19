@@ -1,3 +1,5 @@
+
+
 ## 燕山大学单片机设计二级项目(ysu_car)
 燕山大学电子信息系单片机二级项目，大四上，小车
 
@@ -11,6 +13,7 @@
   - [ ] 电机控制
   - [ ] 循迹模块
   - [ ] 红外避障模块
+  - [ ] 红外遥控模块
   - [ ] 追光模块
   - [ ] 超声波模块
   - [ ] 舵机模块
@@ -66,7 +69,6 @@ typedef enum{
 	MODE_ULTRASONIC_DISTANCE=1<<7,
 	MODE_BATTERY_POWER=1<<8,
 	MODE_DANCE = 1<<9,
-	
 	
 	
 	MODE_RED_LIGHT = 1<<13,
